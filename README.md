@@ -31,3 +31,13 @@ An end-to-end tabular machine learning pipeline developed for the **GCI World 20
 - `HOME_CREDIT_DEFAULT_RISK.ipynb` — Complete preprocessing, feature engineering, cross-validation, and submission script.
 - `feature_importance.png` — Visualization of the top 25 most predictive features.
 - `requirements.txt` — Required Python packages.
+- ## 🚀 How to Run & Dataset Note
+
+> **Note on Data Privacy:** Due to competition rules and data restrictions, the raw dataset files (`train.csv`, `test.csv`, `sample_submission.csv`) are not included in this repository.
+
+To run this notebook on your own environment:
+1. Obtain the competition dataset (`train.csv`, `test.csv`, and `sample_submission.csv`) from the official GCI / Kaggle competition source (or use any compatible tabular dataset with the same schema).
+2. Upload the files to your Google Drive (or local directory).
+3. Update the `BASE_PATH` variable in **Step 2** of the notebook to match your folder path:
+   ```python
+   BASE_PATH = '/content/drive/MyDrive/YOUR_FOLDER_PATH/'
